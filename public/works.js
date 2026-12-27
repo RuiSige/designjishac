@@ -32,4 +32,4 @@ const works = [
   { category: "package", title: "吉川自然農園｜カレンデュラ", image: "/images/04_calendula.webp", description: "カレンデュラのパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜みかん蜜", image: "/images/05_mikan_honey.webp", description: "みかん蜜のパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜純黒糖", image: "/images/06_brown_sugar.webp", description: "純黒糖のパッケージデザイン。" },
-
+];
