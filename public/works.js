@@ -113,10 +113,6 @@ const works = [
         image: "/images/package-onomichi-ginger-syrup-label.webp"
       },
       {
-        title: "ドライみかん",
-        image: "/images/package-onomichi-dried-mikan.webp"
-      },
-      {
         title: "オノミチアイス 商品写真",
         image: "/images/package-onomichi-ice-product.webp"
       },
@@ -130,6 +126,16 @@ const works = [
       }
     ]
   },
+  {
+  category: "package",
+  title: "尾道柑橘工房｜ドライみかん",
+  image: "/images/onomichi-drymikan-label.webp",
+  detailImages: [
+    "/images/onomichi-drymikan-label.webp",
+    "/images/onomichi-drymikan-product.webp"
+  ],
+  description: "猫とみかんをモチーフにしたドライみかんのラベルデザイン。"
+},
 
 
 
