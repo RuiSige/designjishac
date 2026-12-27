@@ -127,15 +127,17 @@ const works = [
     ]
   },
   {
-  category: "package",
-  title: "尾道柑橘工房｜ドライみかん",
-  image: "/images/onomichi-drymikan-label.webp",
-  detailImages: [
-    "/images/onomichi-drymikan-label.webp",
-    "/images/onomichi-drymikan-product.webp"
-  ],
-  description: "猫とみかんをモチーフにしたドライみかんのラベルデザイン。"
-},
+    category: "package",
+    title: "尾道柑橘工房｜ドライみかん",
+    image: "/images/onomichi-drymikan-label.webp",
+    description: "猫とみかんをモチーフにしたドライみかんのラベルデザイン。",
+    detailImages: [
+      {
+        title: "商品写真",
+        image: "/images/onomichi-drymikan-product.webp"
+      }
+    ]
+  },
 
 
 
