@@ -32,7 +32,12 @@ const works = [
   { category: "package", title: "吉川自然農園｜カレンデュラ", image: "/images/04_calendula.webp", description: "カレンデュラのパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜みかん蜜", image: "/images/05_mikan_honey.webp", description: "みかん蜜のパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜純黒糖", image: "/images/06_brown_sugar.webp", description: "純黒糖のパッケージデザイン。" },
-  
+  { category: "package", title: "星月san｜ストレートジュース", image: "/images/package-hoshizuki-bottles.webp", description: "大三島で育った柑橘を使用したストレートジュースのラベルデザイン。4種類のシリーズ展開。" },
+  { category: "package", title: "星月san｜せとか", image: "/images/package-hoshizuki-setoka.webp", description: "せとかのジュースラベルデザイン。" },
+  { category: "package", title: "星月san｜タロッコ", image: "/images/package-hoshizuki-tarocco.webp", description: "タロッコのジュースラベルデザイン。" },
+  { category: "package", title: "星月san｜はるか", image: "/images/package-hoshizuki-haruka.webp", description: "はるかのジュースラベルデザイン。" },
+  { category: "package", title: "星月san｜マドンナ", image: "/images/package-hoshizuki-madonna.webp", description: "マドンナのジュースラベルデザイン。" },
+
   // PRINT DESIGN
   { category: "print", title: "向栄堂｜スタンプカード", image: "/images/print-koueido-stamp-card.webp", description: "向栄堂のスタンプカードデザイン。" },
   { category: "print", title: "向栄堂｜のぼり", image: "/images/print-koueido-nobori.webp", description: "向栄堂の店舗用のぼりデザイン。" },
