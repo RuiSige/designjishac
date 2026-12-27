@@ -134,7 +134,12 @@ const works = [
       }
     ]
   },
-
+{
+  category: "package",
+  title: "たびたす｜ドライフルーツパッケージ",
+  image: "/images/package-tabitasu-dried-fruit.webp",
+  description: "しまなみの柑橘を使用したドライフルーツのパッケージデザイン。"
+},
 
 
   // PRINT DESIGN
