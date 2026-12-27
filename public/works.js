@@ -57,6 +57,24 @@ const works = [
       }
     ]
   },
+  
+  {
+    category: "package",
+    title: "大三島・宗方｜敏ジュース",
+    image: "/images/package-munakata-mikan.webp",
+    description: "大三島・宗方の敏ジュース。みかんとみっくす、2種類のラベルデザイン。",
+    detailImages: [
+      {
+        title: "みかん",
+        image: "/images/package-munakata-mikan.webp"
+      },
+      {
+        title: "みっくす",
+        image: "/images/package-munakata-mix.webp"
+      }
+    ]
+  },
+
 
   // PRINT DESIGN
   { category: "print", title: "向栄堂｜スタンプカード", image: "/images/print-koueido-stamp-card.webp", description: "向栄堂のスタンプカードデザイン。" },
