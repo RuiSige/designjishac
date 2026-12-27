@@ -98,10 +98,6 @@ const works = [
     detailImages: [
       {
         title: "オノミチアイス",
-        image: "/images/package-onomichi-ice-label.webp"
-      },
-      {
-        title: "尾道柑橘工房 ロゴ",
         image: "/images/package-onomichi-logo-main.webp"
       },
       {
