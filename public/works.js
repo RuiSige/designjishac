@@ -89,6 +89,48 @@ const works = [
       }
     ]
   },
+  
+  {
+    category: "package",
+    title: "尾道柑橘工房｜商品パッケージ",
+    image: "/images/package-onomichi-ice-product.webp",
+    description: "尾道柑橘工房の商品ロゴ・パッケージデザイン。柑橘と猫をモチーフに、複数の商品へ展開。",
+    detailImages: [
+      {
+        title: "オノミチアイス",
+        image: "/images/package-onomichi-ice-label.webp"
+      },
+      {
+        title: "尾道柑橘工房 ロゴ",
+        image: "/images/package-onomichi-logo-main.webp"
+      },
+      {
+        title: "ロゴデザイン展開",
+        image: "/images/package-onomichi-logo-layout.webp"
+      },
+      {
+        title: "ジンジャーシロップ",
+        image: "/images/package-onomichi-ginger-syrup-label.webp"
+      },
+      {
+        title: "ドライみかん",
+        image: "/images/package-onomichi-dried-mikan.webp"
+      },
+      {
+        title: "オノミチアイス 商品写真",
+        image: "/images/package-onomichi-ice-product.webp"
+      },
+      {
+        title: "コンフィチュール・シロップ",
+        image: "/images/package-onomichi-confiture.webp"
+      },
+      {
+        title: "ジュースラベル",
+        image: "/images/package-onomichi-juice-label.webp"
+      }
+    ]
+  },
+
 
 
   // PRINT DESIGN
