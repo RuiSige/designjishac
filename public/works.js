@@ -195,4 +195,27 @@ const works = [
     }
   ]
 },
+{
+  category: "print",
+  title: "因島｜たこ焼きそら・のぼり",
+  image: "/images/print-in-no-shima-takoyaki-sora-nobori-white.webp",
+  description: "因島のたこ焼きそら。店舗用のぼりデザイン。"
+},
+{
+  category: "print",
+  title: "因島｜たこ焼きそら・販促デザイン",
+  image: "/images/print-in-no-shima-takoyaki-sora-banner.webp",
+  description: "たこ焼きそらの横断幕とのぼりのデザイン。",
+  detailImages: [
+    {
+      title: "横断幕",
+      image: "/images/print-in-no-shima-takoyaki-sora-banner.webp"
+    },
+    {
+      title: "のぼり",
+      image: "/images/print-in-no-shima-takoyaki-sora-nobori-red.webp"
+    }
+  ]
+},
+  
 ];
