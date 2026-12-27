@@ -217,5 +217,24 @@ const works = [
     }
   ]
 },
+{
+  category: "print",
+  title: "しまなみかぶぬしミーティング｜ステッカーステーション",
+  image: "/images/print-cubnushi-sticker-station.webp",
+  description: "しまなみかぶぬしミーティングとステッカーステーションのロゴ・サインデザイン。",
+  detailImages: [
+    {
+      title: "ミーティング・ステッカーステーション",
+      image: "/images/print-cubnushi-sticker-station.webp"
+    }
+  ]
+},
+{
+  category: "print",
+  title: "大三島マルシェ｜のぼり",
+  image: "/images/print-omishima-marche-nobori.webp",
+  description: "大三島マルシェの開催を知らせる店舗用のぼりデザイン。"
+},
+  
   
 ];
