@@ -1,3 +1,4 @@
+
 // designJishac 作品一覧。画像は public/images/ に配置してください。
 const works = [
   { category: "logo", title: "Jishac", image: "/images/logo-jishac.png", description: "" },
@@ -22,13 +23,12 @@ const works = [
   { category: "logo", title: "向栄堂", image: "/images/logo-向栄堂.jpg", description: "" },
   { category: "logo", title: "大三島マルシェ", image: "/images/logo-大三島マルシェ.png", description: "" },
   { category: "logo", title: "尾道柑橘工房", image: "/images/logo-尾道柑橘工房.png", description: "" },
-];
+
   // PACKAGE DESIGN
-  { category: "package", title: "吉川自然農園｜ジュース", image: "/images/yoshikawa_package_images/01_juice_bottles.webp", description: "吉川自然農園の商品パッケージデザイン。ジュース4種類のラベル展開。" },
+  { category: "package", title: "吉川自然農園｜ジュース", image: "/images/yoshikawa_package_images/01_juice_bottles.webp", description: "ジュース4種類のラベル展開。" },
   { category: "package", title: "吉川自然農園｜八朔ジャム", image: "/images/yoshikawa_package_images/02_hassaku_jam.webp", description: "八朔ジャムのパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜伊予柑ジャム", image: "/images/yoshikawa_package_images/03_iyokan_jam.webp", description: "伊予柑ジャムのパッケージデザイン。" },
-  { category: "package", title: "吉川自然農園｜カレンデュラ", image: "/images/yoshikawa_package_images/04_calendula.webp", description: "カレンデュラ商品のパッケージデザイン。" },
+  { category: "package", title: "吉川自然農園｜カレンデュラ", image: "/images/yoshikawa_package_images/04_calendula.webp", description: "カレンデュラのパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜みかん蜜", image: "/images/yoshikawa_package_images/05_mikan_honey.webp", description: "みかん蜜のパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜純黒糖", image: "/images/yoshikawa_package_images/06_brown_sugar.webp", description: "純黒糖のパッケージデザイン。" },
 ];
-
