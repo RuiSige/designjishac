@@ -23,8 +23,7 @@ modalGallery.style.cssText = `
   margin-top: 20px;
 `;
 
-document.querySelector('.modal-description')?.after(modalGallery);
-
+document.querySelector('#modal-description').after(modalGallery);
 // カテゴリーごとの作品一覧
 for (const category of categories) {
   const section = document.createElement('section');
