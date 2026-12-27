@@ -27,8 +27,23 @@ const works = [
  
   // PACKAGE DESIGN
   { category: "package", title: "吉川自然農園｜ジュース", image: "/images/01_juice_bottles.webp", description: "ジュース4種類のラベル展開。" },
-  { category: "package", title: "吉川自然農園｜八朔ジャム", image: "/images/02_hassaku_jam.webp", description: "八朔ジャムのパッケージデザイン。" },
-  { category: "package", title: "吉川自然農園｜伊予柑ジャム", image: "/images/03_iyokan_jam.webp", description: "伊予柑ジャムのパッケージデザイン。" },
+ 
+  {
+    category: "package",
+    title: "吉川自然農園｜ジャム",
+    image: "/images/02_hassaku_jam.webp",
+    description: "吉川自然農園のジャムシリーズ。八朔と伊予柑、2種類のラベルデザイン。",
+    detailImages: [
+      {
+        title: "八朔ジャム",
+        image: "/images/02_hassaku_jam.webp"
+      },
+      {
+        title: "伊予柑ジャム",
+        image: "/images/03_iyokan_jam.webp"
+      }
+    ]
+  },
   { category: "package", title: "吉川自然農園｜カレンデュラ", image: "/images/04_calendula.webp", description: "カレンデュラのパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜みかん蜜", image: "/images/05_mikan_honey.webp", description: "みかん蜜のパッケージデザイン。" },
   { category: "package", title: "吉川自然農園｜純黒糖", image: "/images/06_brown_sugar.webp", description: "純黒糖のパッケージデザイン。" },
