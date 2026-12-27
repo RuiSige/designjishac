@@ -140,5 +140,54 @@ const works = [
   // PRINT DESIGN
   { category: "print", title: "向栄堂｜スタンプカード", image: "/images/print-koueido-stamp-card.webp", description: "向栄堂のスタンプカードデザイン。" },
   { category: "print", title: "向栄堂｜のぼり", image: "/images/print-koueido-nobori.webp", description: "向栄堂の店舗用のぼりデザイン。" },
-  
+
+  {
+  category: "print",
+  title: "尾道柑橘工房｜パンフレット",
+  image: "/images/print-onomichi-pamphlet-out.webp",
+  description: "尾道柑橘工房の柑橘体験施設を紹介する、巻き三つ折りパンフレットのデザイン。",
+  detailImages: [
+    {
+      title: "外面",
+      image: "/images/print-onomichi-pamphlet-out.webp"
+    },
+    {
+      title: "内面",
+      image: "/images/print-onomichi-pamphlet-in.webp"
+    }
+  ]
+},
+
+  {
+  category: "print",
+  title: "吉川自然農園｜パンフレット",
+  image: "/images/print-yoshikawa-pamphlet-out.jpg",
+  description: "吉川自然農園の農園紹介・商品案内を掲載した巻き三つ折りパンフレットのデザイン。",
+  detailImages: [
+    {
+      title: "外面",
+      image: "/images/print-yoshikawa-pamphlet-out.jpg"
+    },
+    {
+      title: "内面",
+      image: "/images/print-yoshikawa-pamphlet-in.jpg"
+    }
+  ]
+},
+  {
+  category: "print",
+  title: "吉川自然農園｜純黒糖パンフレット",
+  image: "/images/print-yoshikawa-kokuto-pamphlet-out.webp",
+  description: "大三島産さとうきびを使用した、しまなみ純黒糖の紹介パンフレット。栽培から製糖までのこだわりを紹介。",
+  detailImages: [
+    {
+      title: "外面",
+      image: "/images/print-yoshikawa-kokuto-pamphlet-out.webp"
+    },
+    {
+      title: "内面",
+      image: "/images/print-yoshikawa-kokuto-pamphlet-in.webp"
+    }
+  ]
+},
 ];
